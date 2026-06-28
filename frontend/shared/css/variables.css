@@ -1,0 +1,37 @@
+:root {
+  /* Cores Zinc - Tema Claro */
+  --bg-color: #f4f4f5; /* Zinc 100 */
+  --surface: #ffffff;
+  --surface-hover: #e4e4e7; /* Zinc 200 */
+  --surface-opaque: #f4f4f5;
+
+  --accent: #ebc58f; /* Gold detail */
+  --accent-2: #d4a373; /* Darker gold */
+  
+  --text: #18181b; /* Zinc 900 */
+  --muted: #71717a; /* Zinc 500 */
+  --border: #e4e4e7; /* Zinc 200 */
+  
+  --modal-bg: #ffffff;
+  --header-bg: #ffffff;
+  --overlay: rgba(0, 0, 0, 0.5);
+
+  --font: 'Outfit', sans-serif;
+  --mono: 'JetBrains Mono', monospace;
+}
+
+body.dark-mode {
+  /* Cores Zinc - Tema Escuro */
+  --bg-color: #18181b; /* Zinc 900 */
+  --surface: #27272a; /* Zinc 800 */
+  --surface-hover: #3f3f46; /* Zinc 700 */
+  --surface-opaque: #27272a;
+
+  --text: #fafafa; /* Zinc 50 */
+  --muted: #a1a1aa; /* Zinc 400 */
+  --border: #3f3f46; /* Zinc 700 */
+  
+  --modal-bg: #18181b;
+  --header-bg: #18181b;
+  --overlay: rgba(0, 0, 0, 0.8);
+}

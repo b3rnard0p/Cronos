@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cronos</title>
+  <link rel="icon" href="/static/public/Logo.png" type="image/png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Shared CSS -->
+  <link rel="stylesheet" href="/static/shared/css/variables.css" />
+  <link rel="stylesheet" href="/static/shared/css/reset.css" />
+  <link rel="stylesheet" href="/static/shared/css/ui.css" />
+
+  <!-- Components CSS -->
+  <link rel="stylesheet" href="/static/components/header/header.css" />
+  <link rel="stylesheet" href="/static/components/tabs/tabs.css" />
+  <link rel="stylesheet" href="/static/components/config_modal/config_modal.css" />
+  <link rel="stylesheet" href="/static/components/news/news.css" />
+  <link rel="stylesheet" href="/static/components/matches/matches.css" />
+  <link rel="stylesheet" href="/static/components/results/results.css" />
+  <link rel="stylesheet" href="/static/components/standings/standings.css" />
+  <link rel="stylesheet" href="/static/components/knockout/knockout.css" />
+  <link rel="stylesheet" href="/static/components/match_modal/match_modal.css" />
+</head>
+
+<body class="dark-mode">
+
+  {% include 'components/header/header.html' %}
+
+  <main class="copa-app">
+    {% include 'components/tabs/tabs.html' %}
+
+    <div class="copa-content">
+      {% include 'components/news/news.html' %}
+      {% include 'components/matches/matches.html' %}
+      {% include 'components/results/results.html' %}
+      {% include 'components/standings/standings.html' %}
+      {% include 'components/knockout/knockout.html' %}
+    </div>
+  </main>
+
+  {% include 'components/match_modal/match_modal.html' %}
+
+  <!-- Shared JS -->
+  <script type="module" src="/static/shared/js/utils.js"></script>
+  <script type="module" src="/static/shared/js/api.js"></script>
+  <script type="module" src="/static/shared/js/state.js"></script>
+
+  <!-- Components JS -->
+  <script type="module" src="/static/components/header/header.js"></script>
+  <script type="module" src="/static/components/tabs/tabs.js"></script>
+  <script type="module" src="/static/components/news/news.js"></script>
+  <script type="module" src="/static/components/matches/matches.js"></script>
+  <script type="module" src="/static/components/results/results.js"></script>
+  <script type="module" src="/static/components/standings/standings.js"></script>
+  <script type="module" src="/static/components/knockout/knockout.js"></script>
+  <script type="module" src="/static/components/match_modal/match_modal.js"></script>
+
+</body>
+
+</html>

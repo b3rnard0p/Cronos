@@ -1,0 +1,108 @@
+.bracket-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.bracket-round {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  position: relative;
+  width: 100%;
+}
+
+.bracket-title {
+  text-align: center;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 1rem;
+  width: 100%;
+}
+
+.ko-match {
+  background: var(--surface-opaque);
+  border: 1px solid var(--border);
+  border-radius: 0;
+  padding: 0.5rem;
+  width: 130px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  position: relative;
+  z-index: 2;
+}
+
+.ko-teams {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  width: 100%;
+  margin-bottom: 0.25rem;
+}
+
+.ko-team {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.ko-name {
+  font-size: 0.75rem;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 70px;
+}
+
+.ko-logo {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ko-logo svg {
+  width: 14px;
+  height: 14px;
+  fill: var(--muted);
+}
+
+.ko-score {
+  font-family: var(--mono);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.ko-date {
+  font-size: 0.65rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+/* Connector Lines - Optional Simplified Lines */
+.ko-connector-up::after, .ko-connector-down::after {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 1rem;
+  background: var(--accent);
+  left: 50%;
+  z-index: 1;
+}
+
+.ko-connector-up::after {
+  top: -1rem;
+}
+
+.ko-connector-down::after {
+  bottom: -1rem;
+}

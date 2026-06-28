@@ -1,0 +1,12 @@
+.group-block { background: transparent; border: none; border-radius: 0; overflow: hidden; }
+.group-block-header { background: transparent; padding: 0 0 1rem 0; border-bottom: none; }
+.group-block-header h4 { font-weight: 700; font-size: 1.2rem; margin: 0; color: var(--accent); }
+.table-wrap { overflow-x: auto; }
+.data-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.data-table th, .data-table td { padding: 0.75rem 0.5rem; text-align: left; }
+.data-table th:first-child, .data-table td:first-child { padding-left: 0; }
+.data-table th:last-child, .data-table td:last-child { padding-right: 0; }
+.data-table th { background: transparent; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.75rem; border-bottom: 1px solid var(--border); }
+.data-table tr { border-bottom: 1px solid var(--border); transition: background 0.2s; }
+.data-table tr:hover { background: rgba(255, 255, 255, 0.02); }
+.data-table tr:last-child { border-bottom: none; }

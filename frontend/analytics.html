@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Analytics - Cronos</title>
+  <link rel="icon" href="/static/public/Logo.png" type="image/png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Shared CSS -->
+  <link rel="stylesheet" href="/static/shared/css/variables.css" />
+  <link rel="stylesheet" href="/static/shared/css/reset.css" />
+  <link rel="stylesheet" href="/static/shared/css/ui.css" />
+
+  <!-- Components CSS -->
+  <link rel="stylesheet" href="/static/components/header/header.css" />
+  <link rel="stylesheet" href="/static/public/css/analytics.css" />
+</head>
+
+<body class="dark-mode">
+
+  {% include 'components/header/header.html' %}
+
+  <main class="analytics-container">
+    <nav class="analytics-nav">
+      <button class="analytics-nav-btn active" data-section="predictive">Modelo Preditivo</button>
+      <button class="analytics-nav-btn" data-section="eda">Análise Exploratória</button>
+    </nav>
+
+    <!-- SECÇÃO PREDICTIVE -->
+    <div class="analytics-section active" id="sec-predictive">
+      <p id="predictive-text" style="color: var(--text); margin-bottom: 1.5rem; font-size: 0.95rem; text-align: justify; line-height: 1.6;"></p>
+      <div class="stats-grid" id="metrics-grid"></div>
+      <h3 style="margin: 2rem 0 1rem; color: var(--accent);">Gráficos de Avaliação do Modelo</h3>
+      <div id="predictive-charts" style="display: flex; flex-direction: column; gap: 1.5rem;"></div>
+    </div>
+
+    <!-- SECÇÃO EDA -->
+    <div class="analytics-section" id="sec-eda">
+      <h3 style="margin-bottom: 1rem; color: var(--accent);">Resumo do Dataset</h3>
+      <div id="eda-summary" style="margin-bottom: 2rem; background: var(--surface); padding: 1.5rem; border-radius: 8px; border: 1px solid var(--border);"></div>
+
+      <h3 style="margin-bottom: 1rem; color: var(--accent);">Gráficos da Análise Exploratória</h3>
+      <div id="eda-charts" style="display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 2rem;"></div>
+
+      <h3 style="margin-bottom: 1rem; color: var(--accent);">Estatísticas Descritivas</h3>
+      <div id="eda-desc" class="table-wrap" style="overflow-x: auto; margin-bottom: 2rem;"></div>
+
+      <h3 style="margin-bottom: 1rem; color: var(--accent);">Tipos de Dados e Valores Nulos</h3>
+      <div id="eda-dtypes" class="table-wrap" style="overflow-x: auto; margin-bottom: 2rem;"></div>
+
+      <h3 style="margin-bottom: 1rem; color: var(--accent);">Primeiras Linhas (Head)</h3>
+      <div id="eda-head" class="table-wrap" style="overflow-x: auto; margin-bottom: 2rem;"></div>
+      
+      <h3 style="margin-bottom: 1rem; color: var(--accent);">Últimas Linhas (Tail)</h3>
+      <div id="eda-tail" class="table-wrap" style="overflow-x: auto; margin-bottom: 2rem;"></div>
+    </div>
+  </main>
+
+  <!-- Shared JS -->
+  <script type="module" src="/static/shared/js/utils.js"></script>
+  <script type="module" src="/static/shared/js/api.js"></script>
+  <script type="module" src="/static/shared/js/state.js"></script>
+
+  <!-- Header JS (para tema) -->
+  <script type="module" src="/static/components/header/header.js"></script>
+
+  <!-- Analytics JS -->
+  <script type="module" src="/static/public/js/analytics.js"></script>
+</body>
+</html>

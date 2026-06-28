@@ -1,0 +1,98 @@
+.copa-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.copa-groups-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+.match-card {
+  background: var(--surface-opaque);
+  border: 1px solid var(--border);
+  border-radius: 0;
+  padding: 1.25rem;
+  transition: transform 0.2s, border-color 0.2s;
+  cursor: pointer;
+}
+
+.match-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+}
+
+.match-card.disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.match-card.disabled:hover {
+  transform: none;
+  border-color: var(--border);
+}
+
+.match-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin-bottom: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.match-teams {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+}
+
+.team-block {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.team-block.away {
+  text-align: right;
+  justify-content: flex-end;
+}
+
+.team-name {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.match-vs {
+  font-weight: 700;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 1.1rem;
+}
+
+.team-logo {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.team-logo svg {
+  width: 14px;
+  height: 14px;
+  fill: var(--muted);
+}
+
+.team-score {
+  font-family: var(--mono);
+  font-weight: 700;
+}
